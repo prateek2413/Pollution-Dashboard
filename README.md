@@ -84,4 +84,3 @@ The dashboard helps users:
 
 Prateek Bishnoi
 B.Tech Computer Science & Engineering
-Software Engineering & Data Science
